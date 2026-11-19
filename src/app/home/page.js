@@ -220,7 +220,7 @@ export default function NewHome() {
                 />
                 <ContactOption 
                     contacticon="/mail.svg"
-                    contactfield="info@realmerconsultingagency.ceo"
+                    contactfield="info@realmerconsultingagency.co"
                 />
                 <ContactOption 
                     contacticon="/phone.svg"
