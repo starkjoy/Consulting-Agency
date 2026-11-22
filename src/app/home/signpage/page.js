@@ -101,7 +101,7 @@ export default function SignInPage() {
               className="account-input"
             />
             {passNote && <p className="pass-note">Minimum of 6 characters</p>}
-            <p className="pass-note">Forgot Password? Contact <span className="admin-email">info@realmerconsultingagency.ceo</span></p>
+            <p className="pass-note">Forgot Password? Contact <span className="admin-email">info@realmerconsultingagency.co</span></p>
           </div>
         </div>
         <div className={ passNote ? "account-passive" : "account-create"}>

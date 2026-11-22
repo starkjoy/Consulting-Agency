@@ -132,7 +132,7 @@ export default function HomeLayout({children}) {
           <Link href="/#subscription" className="footer-link">Subscription</Link>
         </div>
         <Image src="/rcg.svg" height={0} width={0} alt="logo" className="footer_rcg"/>
-        <p className="footer-link copyright">Copyright 2025</p>
+        <p className="footer-link copyright">Copyright 2026</p>
       </footer>
     </div>
   );
