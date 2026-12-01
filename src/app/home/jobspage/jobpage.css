@@ -155,6 +155,8 @@
 
 .job-description {
     border: 2px solid red;
+    height: 100%;
+    margin-bottom: 10px;
 }
 
 .bottom-filter {
