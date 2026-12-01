@@ -153,6 +153,10 @@
     margin-top: 20px;
 }
 
+.job-description {
+    border: 2px solid red;
+}
+
 .bottom-filter {
     display: flex;
     flex-direction: column;
