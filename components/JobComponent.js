@@ -33,7 +33,7 @@ export default function JobComponent({job}) {
         return `${diffDays} day${diffDays !== 1 ? "s" : ""} ago`;
     };
 
-    const shortenDescription = (text, wordLimit = 20) => {
+    const shortenDescription = (text, wordLimit = 10) => {
         if (!text) return "";
         
         const words = text.split(/\s+/); // split by spaces
