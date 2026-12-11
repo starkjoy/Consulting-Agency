@@ -6,7 +6,7 @@ export async function sendFormEmail({ metadata, attachments }) {
 
   // 2. Create transporter using the Ethereal account
   const transporter = nodemailer.createTransport({
-    host: "smtp.hostinger.com",
+    host: "mail.privateemail.com",
     port: 465,
     secure: true,
     auth: {
